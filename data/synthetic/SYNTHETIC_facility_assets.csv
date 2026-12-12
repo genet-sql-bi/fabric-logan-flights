@@ -1,0 +1,97 @@
+AssetID,AssetName,AssetType,Terminal,Location,InstallYear,Criticality
+AST-0001,A-JB-001,Jet bridge,A,Gate A4,1995,Medium
+AST-0002,A-JB-002,Jet bridge,A,Gate A8,2002,High
+AST-0003,A-JB-003,Jet bridge,A,Gate A4,2016,Medium
+AST-0004,A-JB-004,Jet bridge,A,Gate A18,1997,Medium
+AST-0005,A-JB-005,Jet bridge,A,Gate A2,1995,High
+AST-0006,A-JB-006,Jet bridge,A,Gate A8,2011,Medium
+AST-0007,A-ESC-007,Escalator,A,Arrivals hall,2001,Medium
+AST-0008,A-ESC-008,Escalator,A,Arrivals hall,2008,High
+AST-0009,A-ESC-009,Escalator,A,Arrivals hall,2003,Low
+AST-0010,A-ELV-010,Elevator,A,Ticketing,2019,Low
+AST-0011,A-ELV-011,Elevator,A,Concourse,2005,High
+AST-0012,A-ELV-012,Elevator,A,Security checkpoint,2019,Medium
+AST-0013,A-BAG-013,Baggage conveyor,A,Ticketing,2007,High
+AST-0014,A-BAG-014,Baggage conveyor,A,Baggage claim,2014,High
+AST-0015,A-BAG-015,Baggage conveyor,A,Ticketing,2018,Medium
+AST-0016,A-HVAC-016,HVAC unit,A,Ticketing,2007,High
+AST-0017,A-HVAC-017,HVAC unit,A,Baggage claim,2021,Medium
+AST-0018,A-HVAC-018,HVAC unit,A,Baggage claim,2013,High
+AST-0019,A-LGT-019,Lighting panel,A,Ticketing,1996,Medium
+AST-0020,A-LGT-020,Lighting panel,A,Baggage claim,1997,Low
+AST-0021,A-MW-021,Moving walkway,A,Ticketing,2007,High
+AST-0022,A-MW-022,Moving walkway,A,Baggage claim,2000,Medium
+AST-0023,A-FIRE-023,Fire alarm panel,A,Security checkpoint,2016,High
+AST-0024,A-FIRE-024,Fire alarm panel,A,Ticketing,2014,Medium
+AST-0025,B-JB-025,Jet bridge,B,Gate B35,2018,High
+AST-0026,B-JB-026,Jet bridge,B,Gate B30,2007,High
+AST-0027,B-JB-027,Jet bridge,B,Gate B36,2002,Medium
+AST-0028,B-JB-028,Jet bridge,B,Gate B4,2002,Low
+AST-0029,B-JB-029,Jet bridge,B,Gate B21,2007,High
+AST-0030,B-JB-030,Jet bridge,B,Gate B14,2013,Low
+AST-0031,B-ESC-031,Escalator,B,Baggage claim,2001,Medium
+AST-0032,B-ESC-032,Escalator,B,Concourse,2015,Medium
+AST-0033,B-ESC-033,Escalator,B,Baggage claim,1999,High
+AST-0034,B-ELV-034,Elevator,B,Arrivals hall,2012,High
+AST-0035,B-ELV-035,Elevator,B,Arrivals hall,2008,Low
+AST-0036,B-ELV-036,Elevator,B,Concourse,2006,High
+AST-0037,B-BAG-037,Baggage conveyor,B,Security checkpoint,2011,Medium
+AST-0038,B-BAG-038,Baggage conveyor,B,Ticketing,2022,High
+AST-0039,B-BAG-039,Baggage conveyor,B,Security checkpoint,2020,Medium
+AST-0040,B-HVAC-040,HVAC unit,B,Arrivals hall,1997,Medium
+AST-0041,B-HVAC-041,HVAC unit,B,Arrivals hall,2009,Medium
+AST-0042,B-HVAC-042,HVAC unit,B,Arrivals hall,2022,Low
+AST-0043,B-LGT-043,Lighting panel,B,Ticketing,2016,Low
+AST-0044,B-LGT-044,Lighting panel,B,Baggage claim,2019,Medium
+AST-0045,B-MW-045,Moving walkway,B,Ticketing,2004,Medium
+AST-0046,B-MW-046,Moving walkway,B,Concourse,1995,Low
+AST-0047,B-FIRE-047,Fire alarm panel,B,Baggage claim,2011,Medium
+AST-0048,B-FIRE-048,Fire alarm panel,B,Arrivals hall,1998,Low
+AST-0049,C-JB-049,Jet bridge,C,Gate C20,2021,Medium
+AST-0050,C-JB-050,Jet bridge,C,Gate C39,2001,High
+AST-0051,C-JB-051,Jet bridge,C,Gate C11,2012,Low
+AST-0052,C-JB-052,Jet bridge,C,Gate C34,1995,Medium
+AST-0053,C-JB-053,Jet bridge,C,Gate C32,1995,High
+AST-0054,C-JB-054,Jet bridge,C,Gate C24,2021,Low
+AST-0055,C-ESC-055,Escalator,C,Security checkpoint,1996,High
+AST-0056,C-ESC-056,Escalator,C,Arrivals hall,1997,High
+AST-0057,C-ESC-057,Escalator,C,Concourse,2021,High
+AST-0058,C-ELV-058,Elevator,C,Arrivals hall,2019,High
+AST-0059,C-ELV-059,Elevator,C,Concourse,2012,High
+AST-0060,C-ELV-060,Elevator,C,Arrivals hall,2022,Medium
+AST-0061,C-BAG-061,Baggage conveyor,C,Security checkpoint,2012,Medium
+AST-0062,C-BAG-062,Baggage conveyor,C,Security checkpoint,2017,Medium
+AST-0063,C-BAG-063,Baggage conveyor,C,Baggage claim,2009,Low
+AST-0064,C-HVAC-064,HVAC unit,C,Concourse,1998,High
+AST-0065,C-HVAC-065,HVAC unit,C,Ticketing,2005,High
+AST-0066,C-HVAC-066,HVAC unit,C,Arrivals hall,2002,Medium
+AST-0067,C-LGT-067,Lighting panel,C,Ticketing,1997,Medium
+AST-0068,C-LGT-068,Lighting panel,C,Ticketing,2002,High
+AST-0069,C-MW-069,Moving walkway,C,Ticketing,2022,Medium
+AST-0070,C-MW-070,Moving walkway,C,Arrivals hall,2002,High
+AST-0071,C-FIRE-071,Fire alarm panel,C,Concourse,2001,Medium
+AST-0072,C-FIRE-072,Fire alarm panel,C,Arrivals hall,2013,Medium
+AST-0073,E-JB-073,Jet bridge,E,Gate E8,2020,Medium
+AST-0074,E-JB-074,Jet bridge,E,Gate E2,1998,Medium
+AST-0075,E-JB-075,Jet bridge,E,Gate E6,2008,Medium
+AST-0076,E-JB-076,Jet bridge,E,Gate E12,1996,Medium
+AST-0077,E-JB-077,Jet bridge,E,Gate E11,1998,High
+AST-0078,E-JB-078,Jet bridge,E,Gate E12,2005,Low
+AST-0079,E-ESC-079,Escalator,E,Ticketing,2002,High
+AST-0080,E-ESC-080,Escalator,E,Arrivals hall,2009,High
+AST-0081,E-ESC-081,Escalator,E,Security checkpoint,2003,Medium
+AST-0082,E-ELV-082,Elevator,E,Ticketing,2009,Low
+AST-0083,E-ELV-083,Elevator,E,Arrivals hall,1998,High
+AST-0084,E-ELV-084,Elevator,E,Arrivals hall,2021,High
+AST-0085,E-BAG-085,Baggage conveyor,E,Ticketing,2019,Low
+AST-0086,E-BAG-086,Baggage conveyor,E,Security checkpoint,2008,Medium
+AST-0087,E-BAG-087,Baggage conveyor,E,Security checkpoint,2022,Medium
+AST-0088,E-HVAC-088,HVAC unit,E,Ticketing,2000,Medium
+AST-0089,E-HVAC-089,HVAC unit,E,Concourse,2003,Low
+AST-0090,E-HVAC-090,HVAC unit,E,Concourse,2004,Medium
+AST-0091,E-LGT-091,Lighting panel,E,Arrivals hall,2016,Medium
+AST-0092,E-LGT-092,Lighting panel,E,Security checkpoint,2001,High
+AST-0093,E-MW-093,Moving walkway,E,Ticketing,2013,Medium
+AST-0094,E-MW-094,Moving walkway,E,Ticketing,2018,Medium
+AST-0095,E-FIRE-095,Fire alarm panel,E,Ticketing,2013,Medium
+AST-0096,E-FIRE-096,Fire alarm panel,E,Arrivals hall,2000,High
