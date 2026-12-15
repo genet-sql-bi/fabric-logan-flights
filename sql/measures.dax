@@ -1,0 +1,17 @@
+// Semantic model: sm_logan (Direct Lake on SQL)
+// Measures table: _Measures = { BLANK () }
+
+Flights = COUNTROWS ( fact_flights )
+
+Cancelled Flights = SUM ( fact_flights[IsCancelled] )
+
+Cancellation Rate = DIVIDE ( [Cancelled Flights], [Flights] )
+
+Operated Flights = [Flights] - [Cancelled Flights] - SUM ( fact_flights[IsDiverted] )
+
+Late Flights = SUM ( fact_flights[IsLate15] )
+
+// On-time = operated flights less than 15 min late (cancelled/diverted excluded)
+On-Time % = 1 - DIVIDE ( [Late Flights], [Operated Flights] )
+
+Avg Delay (min) = AVERAGE ( fact_flights[DelayMinutes] )
